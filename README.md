@@ -45,7 +45,7 @@ The existing open-source matchmaking PWA is the starting point. Booking and broa
 
 Acquire land in one city where the founder understands the local regulatory environment. Develop a pilot facility with both open-air and underground experiences.
 
-![Conceptual architecture: outdoor padel, covered padel, food facilities and health-testing labs above ground; indoor fitness and an aquarium spa below ground](docs/assets/physical-pilot-concept.svg)
+![Conceptual architecture: outdoor padel, covered padel, food facilities and health-testing labs above ground; indoor fitness and an aquarium spa below ground](docs/assets/physical-pilot-food-health-labs.svg)
 
 | Space | Design intent |
 |---|---|

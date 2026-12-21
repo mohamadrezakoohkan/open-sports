@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Open Sports physical pilot — conceptual section</title>
+<desc id="desc">Above ground: outdoor padel, covered padel, food facilities and health-testing laboratories. Two underground facilities: an indoor gym and recovery spa with a large aquarium.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7efe8"/><stop offset="1" stop-color="#f8f6ef"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#2ab6b0"/><stop offset="1" stop-color="#123b55"/></linearGradient>
+ <pattern id="soil" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16L16 0" stroke="#394044" stroke-width="1" opacity=".3"/></pattern>
+</defs>
+<rect width="1200" height="760" rx="14" fill="#f3f2eb"/>
+<rect x="22" y="22" width="1156" height="115" rx="8" fill="#f3f2eb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="54" y="64" font-size="16" font-weight="700" fill="#50725c" letter-spacing="3">OPEN SPORTS / PHYSICAL PILOT</text>
+ <text x="54" y="106" font-size="34" fill="#172b28" font-weight="700">A place to move and recover.</text>
+ <rect x="32" y="130" width="1136" height="270" fill="url(#sky)"/>
+ <circle cx="1095" cy="170" r="35" fill="#ead7a0" opacity=".8"/>
+ <text x="54" y="157" font-size="12" font-weight="700" fill="#426c55" letter-spacing="2">ABOVE GROUND</text>
+ <path d="M32 331H1168V401H32Z" fill="#9caf84"/>
+ <!-- Outdoor padel, perspective court -->
+ <g transform="translate(67 192)" stroke-linejoin="round">
+ <polygon points="0,109 248,109 291,36 43,36" fill="#448d81" stroke="#38665b" stroke-width="2"/>
+ <path d="M43 36V0H291V36M0 109V70L43 0M291 0L248 70V109M0 70H248" fill="none" stroke="#385d55" stroke-width="3"/>
+ <path d="M23 70L267 70M68 43L30 101M265 44L231 101M48 75H244M151 36L108 109" stroke="#f8f6ed" stroke-width="2" fill="none"/>
+ <path d="M127 36L85 109M127 18L85 91M127 18V36M85 91V109" stroke="#243d3c" stroke-width="2" stroke-dasharray="3 2" fill="none"/>
+ <rect x="69" y="48" width="5" height="23" rx="2" fill="#243d3c"/><circle cx="71" cy="43" r="5" fill="#d2a76e"/>
+ <rect x="207" y="76" width="5" height="23" rx="2" fill="#243d3c"/><circle cx="209" cy="71" r="5" fill="#d2a76e"/>
+ </g>
+ <!-- covered padel -->
+ <g transform="translate(438 173)" stroke-linejoin="round">
+ <polygon points="0,114 230,114 278,53 48,53" fill="#448d81" stroke="#385d55" stroke-width="2"/>
+ <path d="M19 113V39L111 0L243 39V113M48 53V26M278 53V27" fill="none" stroke="#53685f" stroke-width="5"/>
+ <polygon points="11,39 110,0 156,-15 280,24 243,39 111,15" fill="#b3c5b6" stroke="#53685f" stroke-width="2"/>
+ <path d="M48 78H254M139 53L92 114M48 53L0 114M230 114L278 53" fill="none" stroke="#f8f6ed" stroke-width="2"/>
+ <path d="M111 53L63 114" stroke="#2b4d48" stroke-width="3" stroke-dasharray="3 2"/>
+ </g>
+ <!-- food and health-testing pavilion -->
+ <g transform="translate(817 189)" stroke-linejoin="round">
+ <path d="M0 111H275" stroke="#557b60" stroke-width="3"/>
+ <rect x="7" y="12" width="260" height="99" rx="3" fill="#d7e4d7" stroke="#53685f" stroke-width="2"/>
+ <path d="M0 12H275L258 1H17Z" fill="#a2b9a6" stroke="#53685f" stroke-width="2"/>
+ <path d="M137 12V111" stroke="#53685f" stroke-width="2"/>
+ <rect x="17" y="25" width="110" height="57" fill="#f3eee1" stroke="#82968a"/>
+ <rect x="147" y="25" width="110" height="57" fill="#edf6f1" stroke="#82968a"/>
+ <!-- food counter, bowl, and produce -->
+ <rect x="24" y="61" width="96" height="9" rx="2" fill="#9e795c"/>
+ <path d="M32 70V78M112 70V78" stroke="#9e795c" stroke-width="3"/>
+ <path d="M58 48H84Q81 60 71 60T58 48Z" fill="#d29a59"/>
+ <circle cx="65" cy="45" r="4" fill="#6a9272"/><circle cx="72" cy="43" r="4" fill="#b16849"/><circle cx="79" cy="45" r="4" fill="#89ad74"/>
+ <!-- lab work surface, specimen tubes, and analytical display -->
+ <rect x="154" y="61" width="96" height="9" rx="2" fill="#658980"/>
+ <path d="M162 70V78M242 70V78" stroke="#658980" stroke-width="3"/>
+ <rect x="161" y="35" width="39" height="22" rx="2" fill="#344b41"/>
+ <path d="M166 47H173L177 42L183 51L189 46H195" stroke="#a9d8bd" stroke-width="1.5" fill="none"/>
+ <g fill="#86b9ae" stroke="#41645b"><rect x="211" y="42" width="7" height="16" rx="2"/><rect x="224" y="38" width="7" height="20" rx="2"/><rect x="237" y="44" width="7" height="14" rx="2"/></g>
+ <g fill="#334f40" font-size="12" font-weight="700" text-anchor="middle"><text x="72" y="98">FOOD</text><text x="202" y="98">HEALTH LABS</text></g>
+ </g>
+ <g fill="#20362e" font-size="21" font-weight="700"><text x="67" y="354">Outdoor padel</text><text x="438" y="354">Covered padel</text><text x="817" y="354">Food &amp; health labs</text></g>
+ <g fill="#334f40" font-size="14"><text x="67" y="377">Open-air courts</text><text x="438" y="377">Sheltered play</text><text x="817" y="377">Food area and health testing</text></g>
+ <!-- below ground -->
+ <rect x="32" y="400" width="1136" height="304" fill="#263238"/>
+ <rect x="32" y="400" width="1136" height="304" fill="url(#soil)"/>
+ <path d="M32 400H1168" stroke="#657c59" stroke-width="6"/>
+ <text x="54" y="432" font-size="12" font-weight="700" fill="#b6d2b9" letter-spacing="2">BELOW GROUND</text>
+ <!-- indoor gym -->
+ <rect x="59" y="453" width="521" height="183" rx="4" fill="#414b4a" stroke="#83938b" stroke-width="2"/>
+ <path d="M59 588H580M59 453L118 486H521L580 453M118 486V588M521 486V588" fill="none" stroke="#758079" stroke-width="2"/>
+ <path d="M125 491H240M380 491H512" stroke="#e9c793" stroke-width="5" stroke-linecap="round"/>
+ <g stroke="#c4ccc4" stroke-width="6" fill="none" stroke-linecap="round">
+ <path d="M139 586V509H234V586M145 520H228M145 554H228"/>
+ <path d="M274 586V528H356V586M274 542H356"/>
+ <path d="M411 586V520H488V586M417 535H482"/>
+ </g>
+ <g fill="#1e2827"><rect x="153" y="551" width="68" height="7" rx="2"/><rect x="284" y="558" width="65" height="7" rx="2"/><rect x="433" y="558" width="36" height="10" rx="2"/></g>
+ <!-- spa with aquarium -->
+ <rect x="609" y="453" width="532" height="183" rx="4" fill="#343f43" stroke="#83938b" stroke-width="2"/>
+ <rect x="636" y="478" width="478" height="88" rx="3" fill="url(#water)" stroke="#77d1c9" stroke-width="3"/>
+ <path d="M646 490Q720 502 790 490T935 490T1104 490" stroke="#a9e3da" opacity=".6" stroke-width="2" fill="none"/>
+ <g fill="#dbeddc" opacity=".9"><path d="M724 513q16-10 33 0q-17 10-33 0l-10 8v-16Z"/><path d="M866 532q20-12 40 0q-20 12-40 0l-10 8v-16Z"/><path d="M1009 509q13-8 26 0q-13 8-26 0l-8 6v-12Z"/></g>
+ <g stroke="#5bb5a0" stroke-width="3" fill="none"><path d="M663 565q-7-17 3-31M671 565q15-18 7-36M1087 565q-10-19 2-38M1094 565q15-19 5-28"/></g>
+ <path d="M636 604H1114" stroke="#858f8b" stroke-width="2"/>
+ <g fill="#b5ac91"><rect x="682" y="581" width="122" height="11" rx="5"/><rect x="953" y="581" width="122" height="11" rx="5"/></g>
+ <path d="M694 592V604M793 592V604M965 592V604M1063 592V604" stroke="#a59e87" stroke-width="4"/>
+ <g fill="#f0f3eb" font-size="21" font-weight="700"><text x="60" y="660">Underground indoor gym</text><text x="609" y="660">Underground spa + aquarium</text></g>
+ <g fill="#b6c8c0" font-size="14"><text x="60" y="681">A deliberately subterranean training space</text><text x="609" y="681">Immersive recovery and relaxation</text></g>
+ <text x="54" y="735" font-size="12" fill="#53665e">Conceptual illustration · not to scale · layout and engineering remain open</text>
+</g></svg>

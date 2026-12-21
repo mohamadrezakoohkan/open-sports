@@ -35,7 +35,7 @@ A single place to discover, access, book and manage physical activity and recove
 | Activity | Experience |
 |---|---|
 | Padel | Play on outdoor or covered courts |
-| Fitness | Train in outdoor or indoor gyms |
+| Fitness | Train in gyms |
 | Squash | Discover and access squash facilities |
 | Spa & recovery | Access relaxation and recovery services, including a proposed men's spa |
 
@@ -45,13 +45,13 @@ The existing open-source matchmaking PWA is the starting point. Booking and broa
 
 Acquire land in one city where the founder understands the local regulatory environment. Develop a pilot facility with both open-air and underground experiences.
 
-![Conceptual architecture: outdoor padel, covered padel and outdoor fitness above ground; indoor fitness and an aquarium spa below ground](docs/assets/physical-pilot-concept.svg)
+![Conceptual architecture: outdoor padel, covered padel, food facilities and health-testing labs above ground; indoor fitness and an aquarium spa below ground](docs/assets/physical-pilot-concept.svg)
 
 | Space | Design intent |
 |---|---|
 | Outdoor padel | Open-air courts |
 | Covered padel | Sheltered courts for an alternative playing environment |
-| Outdoor gym | Open-air strength and fitness training |
+| Food & health-testing labs | A dedicated food area and health-testing laboratories; the exact food offering, test menu and operating model remain open |
 | Underground indoor gym | An intentionally subterranean training environment |
 | Underground spa | A recovery space featuring an aquarium; architecture, lighting and materials emphasize the feeling of being underground rather than disguising it |
 
@@ -75,11 +75,11 @@ The business hypothesis is that lowering the cost per quality experience can att
 ### 5. What remains open
 
 - The pilot city, site and exact architectural reference.
-- Land, construction, operations, regulatory feasibility and investment requirements.
+- Land, construction, operations, regulatory feasibility and investment requirements, including those for food service and health-testing labs.
 - Pricing, unit economics and how demand will be validated.
 - When and whether booking, facilities and paid services enter the product roadmap.
 
-**Source:** The founder's concept conversation on 21 December 2026, covering the digital sports platform, the economics of human exertion, a one-city physical pilot and its architectural program. The economic diagram is a structured interpretation of the founder's idea, not a measured result.
+**Source:** The founder's concept conversation on 21 December 2026, covering the digital sports platform, the economics of human exertion, a one-city physical pilot and its architectural program, including the subsequent instruction to replace the outdoor gym with food and health-testing labs. The economic diagram is a structured interpretation of the founder's idea, not a measured result.
 
 ---
 

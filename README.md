@@ -9,6 +9,80 @@ The owner resolved the product choices and delegated remaining small defaults.
 but four assistant reply bodies and earlier conversation history were unavailable.
 Current decisions do not recover that missing history. See [source coverage](docs/sources/recovery-status.md).
 
+## Long-term vision — the human fatigue economy
+
+> **How can we continuously reduce the cost of delivering a valuable physical experience without reducing its quality?**
+
+**Proposal — owner-defined concept, 21 December 2026.** This is a long-term vision for Open Sports, not a change to the free matchmaking MVP described below.
+
+### 1. First principles
+
+Humans need movement, physical exertion, rest and recovery. Sports and wellness facilities are ways to satisfy those recurring needs. Open Sports explores the economics of that cycle: earning revenue by making enjoyable physical activity and recovery more accessible, efficient and affordable.
+
+```mermaid
+flowchart LR
+    A["Movement & sport"] --> B["Physical exertion"]
+    B --> C["Rest & recovery"]
+    C --> A
+```
+
+The goal is not to maximize exhaustion. It is to create value from voluntary, healthy activity and recovery.
+
+### 2. Digital platform
+
+A single place to discover, access, book and manage physical activity and recovery services:
+
+| Activity | Experience |
+|---|---|
+| Padel | Play on outdoor or covered courts |
+| Fitness | Train in outdoor or indoor gyms |
+| Squash | Discover and access squash facilities |
+| Spa & recovery | Access relaxation and recovery services, including a proposed men's spa |
+
+The existing open-source matchmaking PWA is the starting point. Booking and broader service management belong to this long-term concept; they are not currently in the MVP.
+
+### 3. Physical pilot
+
+Acquire land in one city where the founder understands the local regulatory environment. Develop a pilot facility with both open-air and underground experiences.
+
+![Conceptual architecture: outdoor padel, covered padel and outdoor fitness above ground; indoor fitness and an aquarium spa below ground](docs/assets/physical-pilot-concept.svg)
+
+| Space | Design intent |
+|---|---|
+| Outdoor padel | Open-air courts |
+| Covered padel | Sheltered courts for an alternative playing environment |
+| Outdoor gym | Open-air strength and fitness training |
+| Underground indoor gym | An intentionally subterranean training environment |
+| Underground spa | A recovery space featuring an aquarium; architecture, lighting and materials emphasize the feeling of being underground rather than disguising it |
+
+An underground gym in La Moraleja, Madrid, is the architectural reference mentioned by the founder. Its exact name has not yet been verified.
+
+The diagram is an original conceptual illustration, not a site plan, an engineering drawing or a depiction of the reference gym. Squash is part of the digital service vision; it has not yet been specified for the physical pilot.
+
+### 4. Economic logic
+
+```mermaid
+flowchart TD
+    A["Lower cost of delivering the experience"] --> B["More affordable and accessible services"]
+    B --> C["Potential for higher demand"]
+    C --> D["Better utilization and operating efficiency"]
+    D --> E["Potential for profitability and scale"]
+    D -.-> A
+```
+
+The business hypothesis is that lowering the cost per quality experience can attract more demand, improve utilization and create a repeatable, scalable model. Each link in the cycle needs to be tested; savings, demand and profitability are not guaranteed.
+
+### 5. What remains open
+
+- The pilot city, site and exact architectural reference.
+- Land, construction, operations, regulatory feasibility and investment requirements.
+- Pricing, unit economics and how demand will be validated.
+- When and whether booking, facilities and paid services enter the product roadmap.
+
+**Source:** The founder's concept conversation on 21 December 2026, covering the digital sports platform, the economics of human exertion, a one-city physical pilot and its architectural program. The economic diagram is a structured interpretation of the founder's idea, not a measured result.
+
+---
+
 ## Read first
 
 - [How to read all the documentation](docs/reading-guide.md)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">Open Sports physical pilot — conceptual section</title>
-<desc id="desc">Three above-ground facilities: outdoor padel, covered padel and outdoor fitness. Two underground facilities: an indoor gym and recovery spa with a large aquarium.</desc>
+<desc id="desc">Above ground: outdoor padel, covered padel, food facilities and health-testing laboratories. Two underground facilities: an indoor gym and recovery spa with a large aquarium.</desc>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7efe8"/><stop offset="1" stop-color="#f8f6ef"/></linearGradient>
  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#2ab6b0"/><stop offset="1" stop-color="#123b55"/></linearGradient>
@@ -32,17 +32,29 @@
  <path d="M48 78H254M139 53L92 114M48 53L0 114M230 114L278 53" fill="none" stroke="#f8f6ed" stroke-width="2"/>
  <path d="M111 53L63 114" stroke="#2b4d48" stroke-width="3" stroke-dasharray="3 2"/>
  </g>
- <!-- outdoor strength training -->
- <g transform="translate(817 189)">
+ <!-- food and health-testing pavilion -->
+ <g transform="translate(817 189)" stroke-linejoin="round">
  <path d="M0 111H275" stroke="#557b60" stroke-width="3"/>
- <path d="M27 109V25H129V109M40 43H115M170 109V47H237V109M170 58H237" fill="none" stroke="#3b5349" stroke-width="7" stroke-linecap="round"/>
- <path d="M39 78H116M39 72V84M116 72V84" stroke="#263b33" stroke-width="5"/>
- <rect x="154" y="95" width="75" height="8" rx="4" fill="#445f54"/>
- <path d="M145 103V111M220 103V111" stroke="#445f54" stroke-width="5"/>
- <circle cx="93" cy="36" r="9" fill="#c59065"/><path d="M93 45V71L80 93M93 71L106 92M93 53L74 43M93 53L112 43" fill="none" stroke="#344b41" stroke-width="5" stroke-linecap="round"/>
+ <rect x="7" y="12" width="260" height="99" rx="3" fill="#d7e4d7" stroke="#53685f" stroke-width="2"/>
+ <path d="M0 12H275L258 1H17Z" fill="#a2b9a6" stroke="#53685f" stroke-width="2"/>
+ <path d="M137 12V111" stroke="#53685f" stroke-width="2"/>
+ <rect x="17" y="25" width="110" height="57" fill="#f3eee1" stroke="#82968a"/>
+ <rect x="147" y="25" width="110" height="57" fill="#edf6f1" stroke="#82968a"/>
+ <!-- food counter, bowl, and produce -->
+ <rect x="24" y="61" width="96" height="9" rx="2" fill="#9e795c"/>
+ <path d="M32 70V78M112 70V78" stroke="#9e795c" stroke-width="3"/>
+ <path d="M58 48H84Q81 60 71 60T58 48Z" fill="#d29a59"/>
+ <circle cx="65" cy="45" r="4" fill="#6a9272"/><circle cx="72" cy="43" r="4" fill="#b16849"/><circle cx="79" cy="45" r="4" fill="#89ad74"/>
+ <!-- lab work surface, specimen tubes, and analytical display -->
+ <rect x="154" y="61" width="96" height="9" rx="2" fill="#658980"/>
+ <path d="M162 70V78M242 70V78" stroke="#658980" stroke-width="3"/>
+ <rect x="161" y="35" width="39" height="22" rx="2" fill="#344b41"/>
+ <path d="M166 47H173L177 42L183 51L189 46H195" stroke="#a9d8bd" stroke-width="1.5" fill="none"/>
+ <g fill="#86b9ae" stroke="#41645b"><rect x="211" y="42" width="7" height="16" rx="2"/><rect x="224" y="38" width="7" height="20" rx="2"/><rect x="237" y="44" width="7" height="14" rx="2"/></g>
+ <g fill="#334f40" font-size="12" font-weight="700" text-anchor="middle"><text x="72" y="98">FOOD</text><text x="202" y="98">HEALTH LABS</text></g>
  </g>
- <g fill="#20362e" font-size="21" font-weight="700"><text x="67" y="354">Outdoor padel</text><text x="438" y="354">Covered padel</text><text x="817" y="354">Outdoor gym</text></g>
- <g fill="#334f40" font-size="14"><text x="67" y="377">Open-air courts</text><text x="438" y="377">Sheltered play</text><text x="817" y="377">Open-air training</text></g>
+ <g fill="#20362e" font-size="21" font-weight="700"><text x="67" y="354">Outdoor padel</text><text x="438" y="354">Covered padel</text><text x="817" y="354">Food &amp; health labs</text></g>
+ <g fill="#334f40" font-size="14"><text x="67" y="377">Open-air courts</text><text x="438" y="377">Sheltered play</text><text x="817" y="377">Food area and health testing</text></g>
  <!-- below ground -->
  <rect x="32" y="400" width="1136" height="304" fill="#263238"/>
  <rect x="32" y="400" width="1136" height="304" fill="url(#soil)"/>
